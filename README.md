@@ -1,11 +1,6 @@
-# blood_bowl_rl
+# LUGL blood bowl
 
-A Blood Bowl engine in Rust and a bot that teaches itself to play by self-play: exact-dice
-expectimax over tables of double estimates (a modification of **LUGL**, Local Updates, Global
-Learning), with a **Deep Sets value network with pair terms** trained continuously on a GPU.
-Two rulesets: **BB2016** exactly as [botbowl](https://github.com/njustesen/botbowl) (the Bot Bowl
-competition engine) plays it, with a bridge so our bot plays inside botbowl, and **BB2025** (real
-Blood Bowl, all 31 teams).
+This is Blood Bowl engine in Rust and a bot that teaches itself to play by self-play, mostly developed using Anthropic's Claude. In a sense, this is classic game AI/RL project, aimed at creating a bot that can play bloodbowl. We have two setups, one for BB2016, which is what the botbowl competition was held on, and one with BB2025, which is the newer version of Blood Bowl. 
 
 **Headline (BB2016, inside botbowl, 200 games per point):** after 17 hours of self-play on one
 machine, the network beats botbowl's scripted bot 0.84, and with one extra decision of search at
@@ -116,19 +111,7 @@ games of that round robin, the top two teams (Amazon 0–2 Skaven) and the bigge
 There is no strong outside opponent for BB2025 (botbowl and Drefsante play BB2016 only), so its
 strength is measured against our stock bot and against its own earlier networks.
 
-### How the network was chosen
 
-The value network decides the strength. BB2016, Elo against the stock bot and earlier checkpoints:
-
-| Value network | Elo reached |
-|---|---|
-| small MLP on the input bits, 512×64 / 512×512 (for comparison) | levels off at ~1,165 |
-| Deep Sets 64 wide | ~1,580 |
-| Deep Sets 128 wide | ~1,615 after 9 h |
-| Deep Sets 128 wide + pair terms (the run above) | ~1,640 after 17 h |
-
-The small MLP scored 0.51 against botbowl's scripted bot inside botbowl. Every experiment:
-`docs/experiments.md`.
 
 ## How it learns
 
@@ -386,42 +369,21 @@ wins. Rosters are in `data/mini/teams/`.
   the convention and lets mirror images share one key (1.62× fewer positions; 2v2 5×3:
   16,981,707 → 10,493,288).
 
-## Speed
 
-`make bench` on the 2-core development machine:
+## Disclaimer
 
-| Step | Rate |
-|---|---|
-| Full game, stock vs stock | 45 games/s |
-| Exact solve, 1v1 mini (complete, 1.0M positions) | 48,700 positions/s |
-| Exact solve, 2v2 mini (first 3M positions) | 59,000 positions/s |
-| Self-play, full game, one thread, random Deep Sets + pairs network | 4.1 games/s |
+This is an unofficial, non-commercial research project. It is not affiliated with, endorsed,
+sponsored or approved by Games Workshop Limited.
 
-`make bench-selfplay` times self-play alone (BB2016, `--sym`, one thread, a random Deep Sets +
-pairs network) and prints a checksum of everything the games produce (table keys, inputs,
-targets), so engine or speed changes can be checked for unchanged results. Reference:
-`d0f2b84c875e7fa78c52d1d6d20af03a ca9f8165b56eb702 24.561358`. `make rel-bench` times the network
-evaluator alone. Binaries are built with `-C target-cpu=native` (`.cargo/config.toml`; remove it
-to copy binaries between machines).
+Blood Bowl, the Blood Bowl logo, Games Workshop, Warhammer, and all associated names, races,
+team names, player positions, skills, characters, images and devices are ® and/or ™, and/or
+© Games Workshop Limited, variably registered around the world, and are used here without
+permission. No challenge to their status is intended. All rights to them remain with their
+owners.
 
-## Layout
+This repository contains no rulebook text, artwork or other copyrighted material from Games
+Workshop: the rules are reimplemented as program logic, and the team icons are generic icons
+from game-icons.net (CC BY 3.0, credited in assets.zip).
 
-```
-src/        engine (game.rs, bb16.rs, bb25/ for BB2025, actions.rs), bots (agents.rs, learn.rs),
-            training (train_auto.rs, learner.rs), value network (net.rs, dsets.rs, planes.rs),
-            Elo (ckpt.rs: checkpoints; teams.rs: BB2025 round robin), exact solver and research
-            tools (solver.rs, induce.rs, rl.rs, cont.rs, mlp.rs), bridge server (serve.rs)
-gpu/        the continuous JAX learner (learner.py)
-bridge/     botbowl bridge (bbbridge.py), matches (match.py), game GIFs (gif.py)
-data/       bb2016/, bb2025/ (31 races and teams), mini/; each with races/, teams/, rules.toml
-assets.zip  files the charts use, read in place: the BB2025 team icons (bb2025/icons/)
-docs/       readme/ (the charts and GIFs above, make readme), bitplanes, bb2025.md, bb2025_skills.md, experiments.md (+ experiments/)
-scripts/    plot.py, plot_elo.py (charts), ds_check.py, ds_mini.sh, plot_ds_mini.py, bitplanes.py,
-            make_bb2025_teams.py, make_team_icons.py
-test/       integration tests (make test)
-models/     each run copies its latest network here
-outputs/    run outputs
-```
-
-All commands and options: `target/release/blood_bowl_rl help`; all targets: `make help`.
-Charts are PDFs drawn by matplotlib (`scripts/plot.py`, from the `.json` next to each PDF).
+botbowl is © its authors (https://github.com/njustesen/botbowl). Drefsante is © Frédéric Bair
+and is not distributed with this project.
