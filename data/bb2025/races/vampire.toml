@@ -1,0 +1,61 @@
+# BB2025 roster from https://bloodbowlbase.ru/bb2025/teams/ (read 27 Nov 2026).
+# ag/pa/av are target numbers as in the book (3+ -> 3; pa 0 = no passing ability).
+name = "Vampire"
+tier = 2
+reroll_cost = 60000
+special_rules = ["Sylvanian Spotlight", "Masters of Undeath"]
+
+[[positions]]
+name = "Thrall Lineman"
+max = 16
+cost = 40000
+ma = 6
+st = 3
+ag = 3
+pa = 4
+av = 8
+skills = []
+
+[[positions]]
+name = "Vampire Runner"
+max = 2
+cost = 100000
+ma = 8
+st = 3
+ag = 2
+pa = 3
+av = 8
+skills = ["Bloodlust (2+)", "Hypnotic Gaze", "Regeneration"]
+
+[[positions]]
+name = "Vampire Thrower"
+max = 2
+cost = 110000
+ma = 6
+st = 4
+ag = 2
+pa = 2
+av = 9
+skills = ["Bloodlust (2+)", "Hypnotic Gaze", "Pass", "Regeneration"]
+
+[[positions]]
+name = "Vampire Blitzer"
+max = 2
+cost = 110000
+ma = 6
+st = 4
+ag = 2
+pa = 4
+av = 9
+skills = ["Bloodlust (3+)", "Hypnotic Gaze", "Juggernaut", "Regeneration"]
+
+[[positions]]
+name = "Vargheist"
+max = 1
+cost = 150000
+ma = 5
+st = 5
+ag = 4
+pa = 6
+av = 10
+skills = ["Bloodlust (3+)", "Claws", "Frenzy", "Loner (4+)", "Regeneration"]

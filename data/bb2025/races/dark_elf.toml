@@ -1,0 +1,56 @@
+# BB2025 roster from https://bloodbowlbase.ru/bb2025/teams/ (read 27 Nov 2026).
+# ag/pa/av are target numbers as in the book (3+ -> 3; pa 0 = no passing ability).
+name = "Dark Elf"
+tier = 1
+reroll_cost = 50000
+special_rules = ["Elven Kingdoms League"]
+[[positions]]
+name = "Dark Elf Lineman"
+max = 16
+cost = 65000
+ma = 6
+st = 3
+ag = 2
+pa = 3
+av = 9
+skills = []
+[[positions]]
+name = "Dark Elf Runner"
+max = 2
+cost = 80000
+ma = 7
+st = 3
+ag = 2
+pa = 3
+av = 8
+skills = ["Dump-off", "Punt"]
+[[positions]]
+name = "Dark Elf Assassin"
+max = 2
+cost = 90000
+ma = 7
+st = 3
+ag = 2
+pa = 4
+av = 8
+skills = ["Hit and Run", "Shadowing", "Stab"]
+[[positions]]
+name = "Dark Elf Blitzer"
+max = 2
+cost = 105000
+ma = 7
+st = 3
+ag = 2
+pa = 3
+av = 9
+skills = ["Block"]
+[[positions]]
+name = "Witch Elf"
+max = 2
+cost = 110000
+ma = 7
+st = 3
+ag = 2
+pa = 4
+av = 8
+skills = ["Dodge", "Frenzy", "Jump Up"]

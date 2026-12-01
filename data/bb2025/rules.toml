@@ -1,0 +1,5 @@
+# League rules used by `validate` when checking a proposed team.
+starting_budget = 1000000   # gold pieces available to build a starting team
+min_players     = 11
+max_players     = 16
+max_rerolls     = 8

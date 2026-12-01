@@ -1,0 +1,16 @@
+# Typical 1,000k BB2025 starting build (950k; scripts/make_bb2025_teams.py).
+name = "Chaos Dwarf"
+race = "Chaos Dwarf"
+rerolls = 3
+
+[[players]]
+position = "Chaos Dwarf Blocker"
+count = 4
+
+[[players]]
+position = "Bull Centaur"
+count = 2
+
+[[players]]
+position = "Hobgoblin Lineman"
+count = 5

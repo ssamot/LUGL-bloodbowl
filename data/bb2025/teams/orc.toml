@@ -1,0 +1,25 @@
+# Typical 1,000k BB2025 starting build (980k; scripts/make_bb2025_teams.py).
+name = "Orc"
+race = "Orc"
+rerolls = 3
+
+[[players]]
+position = "Orc Blitzer"
+count = 2
+
+[[players]]
+position = "Big Un Blocker"
+count = 2
+
+[[players]]
+position = "Orc Thrower"
+count = 1
+extra_skills = ["Pro"]   # Team Captain
+
+[[players]]
+position = "Troll"
+count = 1
+
+[[players]]
+position = "Orc Lineman"
+count = 5

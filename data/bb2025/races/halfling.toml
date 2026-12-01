@@ -1,0 +1,50 @@
+# BB2025 roster from https://bloodbowlbase.ru/bb2025/teams/ (read 27 Nov 2026).
+# ag/pa/av are target numbers as in the book (3+ -> 3; pa 0 = no passing ability).
+name = "Halfling"
+tier = 4
+reroll_cost = 60000
+special_rules = []
+
+[[positions]]
+name = "Halfling Hopeful"
+max = 16
+cost = 30000
+ma = 5
+st = 2
+ag = 3
+pa = 4
+av = 7
+skills = ["Dodge", "Right Stuff", "Stunty"]
+
+[[positions]]
+name = "Halfling Hefty"
+max = 2
+cost = 50000
+ma = 5
+st = 2
+ag = 3
+pa = 3
+av = 8
+skills = ["Dodge", "Fend", "Stunty"]
+
+[[positions]]
+name = "Halfling Catcher"
+max = 2
+cost = 55000
+ma = 5
+st = 2
+ag = 3
+pa = 4
+av = 7
+skills = ["Catch", "Dodge", "Right Stuff", "Sprint", "Stunty"]
+
+[[positions]]
+name = "Athel Forest Treeman"
+max = 2
+cost = 120000
+ma = 2
+st = 6
+ag = 5
+pa = 5
+av = 11
+skills = ["Mighty Blow", "Stand Firm", "Strong Arm", "Take Root", "Thick Skull", "Throw Team-mate", "Timmm-ber!"]

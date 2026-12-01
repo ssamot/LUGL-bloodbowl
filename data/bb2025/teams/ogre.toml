@@ -1,0 +1,16 @@
+# Typical 1,000k BB2025 starting build (950k; scripts/make_bb2025_teams.py).
+name = "Ogre"
+race = "Ogre"
+rerolls = 2
+
+[[players]]
+position = "Ogre Blocker"
+count = 4
+
+[[players]]
+position = "Ogre Runt Punter"
+count = 1
+
+[[players]]
+position = "Gnoblar Lineman"
+count = 7

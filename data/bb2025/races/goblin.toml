@@ -1,0 +1,94 @@
+# BB2025 roster from https://bloodbowlbase.ru/bb2025/teams/ (read 27 Nov 2026).
+# ag/pa/av are target numbers as in the book (3+ -> 3; pa 0 = no passing ability).
+name = "Goblin"
+tier = 4
+reroll_cost = 60000
+special_rules = ["Bribery and Corruption"]
+
+[[positions]]
+name = "Goblin Lineman"
+max = 16
+cost = 40000
+ma = 6
+st = 2
+ag = 3
+pa = 4
+av = 8
+skills = ["Dodge", "Right Stuff", "Stunty"]
+
+[[positions]]
+name = "Looney"
+max = 1
+cost = 40000
+ma = 6
+st = 2
+ag = 3
+pa = 0
+av = 8
+skills = ["Chainsaw", "No Ball", "Secret Weapon", "Stunty"]
+
+[[positions]]
+name = "Bomma"
+max = 1
+cost = 45000
+ma = 6
+st = 2
+ag = 3
+pa = 4
+av = 8
+skills = ["Bombardier", "Dodge", "Secret Weapon", "Stunty"]
+
+[[positions]]
+name = "'Ooligan"
+max = 1
+cost = 60000
+ma = 6
+st = 2
+ag = 3
+pa = 5
+av = 8
+skills = ["Dirty Player (+1)", "Disturbing Presence", "Dodge", "Right Stuff", "Stunty", "Taunt"]
+
+[[positions]]
+name = "Doom Diver"
+max = 1
+cost = 65000
+ma = 6
+st = 2
+ag = 3
+pa = 6
+av = 8
+skills = ["Dodge", "Right Stuff", "Stunty", "Swoop"]
+
+[[positions]]
+name = "Fanatic"
+max = 1
+cost = 70000
+ma = 3
+st = 7
+ag = 3
+pa = 0
+av = 8
+skills = ["Ball & Chain", "No Ball", "Secret Weapon", "Stunty"]
+
+[[positions]]
+name = "Pogoer"
+max = 1
+cost = 75000
+ma = 7
+st = 2
+ag = 3
+pa = 4
+av = 8
+skills = ["Dodge", "Pogo", "Stunty"]
+
+[[positions]]
+name = "Trained Troll"
+max = 2
+cost = 115000
+ma = 4
+st = 5
+ag = 5
+pa = 5
+av = 10
+skills = ["Always Hungry", "Mighty Blow", "Projectile Vomit", "Really Stupid", "Regeneration", "Throw Team-mate"]

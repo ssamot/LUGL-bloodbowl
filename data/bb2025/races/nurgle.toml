@@ -1,0 +1,50 @@
+# BB2025 roster from https://bloodbowlbase.ru/bb2025/teams/ (read 27 Nov 2026).
+# ag/pa/av are target numbers as in the book (3+ -> 3; pa 0 = no passing ability).
+name = "Nurgle"
+tier = 3
+reroll_cost = 60000
+special_rules = ["Favoured of Nurgle", "Brawlin' Brutes"]
+
+[[positions]]
+name = "Rotter"
+max = 16
+cost = 40000
+ma = 5
+st = 3
+ag = 4
+pa = 6
+av = 9
+skills = ["Decay", "Plague Ridden"]
+
+[[positions]]
+name = "Pestigor"
+max = 2
+cost = 70000
+ma = 6
+st = 3
+ag = 3
+pa = 4
+av = 9
+skills = ["Horns", "Plague Ridden", "Regeneration", "Steady Footing", "Thick Skull"]
+
+[[positions]]
+name = "Bloater"
+max = 4
+cost = 110000
+ma = 4
+st = 4
+ag = 4
+pa = 6
+av = 10
+skills = ["Disturbing Presence", "Foul Appearance", "Plague Ridden", "Regeneration", "Stand Firm", "Unsteady"]
+
+[[positions]]
+name = "Rotspawn"
+max = 1
+cost = 140000
+ma = 4
+st = 5
+ag = 5
+pa = 6
+av = 10
+skills = ["Disturbing Presence", "Foul Appearance", "Loner (4+)", "Mighty Blow", "Pick-me-up", "Plague Ridden", "Really Stupid", "Regeneration", "Tentacles"]

@@ -1,0 +1,36 @@
+# Typical 1,000k BB2025 starting build (960k; scripts/make_bb2025_teams.py).
+name = "Underworld Denizens"
+race = "Underworld Denizens"
+rerolls = 2
+
+[[players]]
+position = "Troll"
+count = 1
+
+[[players]]
+position = "Rat Ogre"
+count = 1
+
+[[players]]
+position = "Skaven Blitzer"
+count = 1
+
+[[players]]
+position = "Gutter Runner"
+count = 1
+
+[[players]]
+position = "Skaven Thrower"
+count = 1
+
+[[players]]
+position = "Skaven Clanrat"
+count = 3
+
+[[players]]
+position = "Goblin Lineman"
+count = 3
+
+[[players]]
+position = "Snotling Lineman"
+count = 2

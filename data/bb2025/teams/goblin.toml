@@ -1,0 +1,36 @@
+# Typical 1,000k BB2025 starting build (925k; scripts/make_bb2025_teams.py).
+name = "Goblin"
+race = "Goblin"
+rerolls = 3
+
+[[players]]
+position = "Trained Troll"
+count = 2
+
+[[players]]
+position = "Looney"
+count = 1
+
+[[players]]
+position = "Bomma"
+count = 1
+
+[[players]]
+position = "'Ooligan"
+count = 1
+
+[[players]]
+position = "Doom Diver"
+count = 1
+
+[[players]]
+position = "Fanatic"
+count = 1
+
+[[players]]
+position = "Pogoer"
+count = 1
+
+[[players]]
+position = "Goblin Lineman"
+count = 4

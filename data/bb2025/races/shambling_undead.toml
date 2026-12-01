@@ -1,0 +1,61 @@
+# BB2025 roster from https://bloodbowlbase.ru/bb2025/teams/ (read 27 Nov 2026).
+# ag/pa/av are target numbers as in the book (3+ -> 3; pa 0 = no passing ability).
+name = "Shambling Undead"
+tier = 2
+reroll_cost = 70000
+special_rules = ["Sylvanian Spotlight", "Masters of Undeath"]
+
+[[positions]]
+name = "Skeleton Lineman"
+max = 16
+cost = 40000
+ma = 5
+st = 3
+ag = 4
+pa = 6
+av = 8
+skills = ["Regeneration", "Thick Skull"]
+
+[[positions]]
+name = "Zombie Lineman"
+max = 16
+cost = 40000
+ma = 4
+st = 3
+ag = 4
+pa = 6
+av = 9
+skills = ["Eye Gouge", "Regeneration", "Unsteady"]
+
+[[positions]]
+name = "Ghoul Runner"
+max = 2
+cost = 75000
+ma = 7
+st = 3
+ag = 3
+pa = 3
+av = 8
+skills = ["Dodge", "Regeneration"]
+
+[[positions]]
+name = "Wight Blitzer"
+max = 2
+cost = 95000
+ma = 6
+st = 3
+ag = 3
+pa = 5
+av = 9
+skills = ["Block", "Regeneration", "Tackle", "Thick Skull"]
+
+[[positions]]
+name = "Mummy"
+max = 2
+cost = 125000
+ma = 3
+st = 5
+ag = 5
+pa = 6
+av = 10
+skills = ["Mighty Blow", "Regeneration"]

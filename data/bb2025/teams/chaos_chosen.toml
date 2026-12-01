@@ -1,0 +1,16 @@
+# Typical 1,000k BB2025 starting build (980k; scripts/make_bb2025_teams.py).
+name = "Chaos Chosen"
+race = "Chaos Chosen"
+rerolls = 2
+
+[[players]]
+position = "Chaos Chosen"
+count = 4
+
+[[players]]
+position = "Minotaur"
+count = 1
+
+[[players]]
+position = "Beastman Lineman"
+count = 6

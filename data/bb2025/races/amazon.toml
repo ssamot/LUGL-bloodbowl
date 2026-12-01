@@ -1,0 +1,46 @@
+# BB2025 roster from https://bloodbowlbase.ru/bb2025/teams/ (read 27 Nov 2026).
+# ag/pa/av are target numbers as in the book (3+ -> 3; pa 0 = no passing ability).
+name = "Amazon"
+tier = 1
+reroll_cost = 60000
+special_rules = []
+[[positions]]
+name = "Eagle Warrior"
+max = 16
+cost = 50000
+ma = 6
+st = 3
+ag = 3
+pa = 4
+av = 8
+skills = ["Dodge"]
+[[positions]]
+name = "Python Warrior"
+max = 2
+cost = 80000
+ma = 6
+st = 3
+ag = 3
+pa = 3
+av = 8
+skills = ["Dodge", "On the Ball", "Pass", "Safe Pass"]
+[[positions]]
+name = "Piranha Warrior"
+max = 2
+cost = 90000
+ma = 7
+st = 3
+ag = 3
+pa = 4
+av = 8
+skills = ["Dodge", "Hit and Run", "Jump Up"]
+[[positions]]
+name = "Jaguar Warrior"
+max = 2
+cost = 110000
+ma = 6
+st = 4
+ag = 3
+pa = 4
+av = 9
+skills = ["Defensive", "Dodge"]

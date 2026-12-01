@@ -1,0 +1,24 @@
+# Typical 1,000k BB2025 starting build (990k; scripts/make_bb2025_teams.py).
+name = "Norse"
+race = "Norse"
+rerolls = 2
+
+[[players]]
+position = "Valkyrie"
+count = 2
+
+[[players]]
+position = "Norse Berserker"
+count = 2
+
+[[players]]
+position = "Ulfwerener"
+count = 2
+
+[[players]]
+position = "Beer Boar"
+count = 2
+
+[[players]]
+position = "Norse Raider"
+count = 5

@@ -1,0 +1,24 @@
+# botbowl's Human team for Bot Bowl (BB2016), in botbowl's player order.
+name = "Human Team"
+race = "Human BB2016"
+rerolls = 3
+
+[[players]]
+position = "Blitzer"
+count = 2
+names = ["Ziggi Abschuss", "Dieter Blunt"]
+
+[[players]]
+position = "Thrower"
+count = 1
+names = ["Luigi Di Passella"]
+
+[[players]]
+position = "Catcher"
+count = 2
+names = ["Fast Ben Jansen", "Helmut Headreka"]
+
+[[players]]
+position = "Lineman"
+count = 7
+names = ["Henny Himmelstein", "Dirk Hero Heldman", "Erdrich Holstein", "Gruff Hackson", "Ivan Kellhoofer", "Walter Damm Kempft", "Gerhard Linebreaker"]

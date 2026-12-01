@@ -1,0 +1,72 @@
+# BB2025 roster from https://bloodbowlbase.ru/bb2025/teams/ (read 27 Nov 2026).
+# ag/pa/av are target numbers as in the book (3+ -> 3; pa 0 = no passing ability).
+name = "Night Goblin"
+tier = 4
+reroll_cost = 70000
+special_rules = ["Underworld Challenge", "Bribery and Corruption"]
+
+[[positions]]
+name = "Night Goblin Lineman"
+max = 16
+cost = 45000
+ma = 6
+st = 2
+ag = 3
+pa = 4
+av = 8
+skills = ["Dodge", "Right Stuff", "Shadowing", "Stunty", "Taunt"]
+
+[[positions]]
+name = "Squig Herder"
+max = 2
+cost = 55000
+ma = 6
+st = 2
+ag = 3
+pa = 5
+av = 8
+skills = ["Dodge", "Disturbing Presence", "Fend", "Squig Restraint", "Stunty"]
+
+[[positions]]
+name = "Squig Hopper"
+max = 2
+cost = 80000
+ma = 7
+st = 3
+ag = 3
+pa = 4
+av = 8
+skills = ["Dodge", "Jump Up", "Monstrous Mouth", "Pogo", "Squig Rage"]
+
+[[positions]]
+name = "Squig Wrangler"
+max = 2
+cost = 70000
+ma = 3
+st = 7
+ag = 3
+pa = 0
+av = 8
+skills = ["Ball & Chain", "No Ball", "Squig Rage", "Stunty"]
+
+[[positions]]
+name = "Cave Squig"
+max = 2
+cost = 85000
+ma = 6
+st = 4
+ag = 3
+pa = 0
+av = 9
+skills = ["Frenzy", "Jump Up", "Monstrous Mouth", "No Ball", "Pogo", "Squig Rage"]
+
+[[positions]]
+name = "Trained Troll"
+max = 1
+cost = 115000
+ma = 4
+st = 5
+ag = 5
+pa = 5
+av = 10
+skills = ["Always Hungry", "Mighty Blow", "Projectile Vomit", "Really Stupid", "Regeneration", "Throw Team-mate"]

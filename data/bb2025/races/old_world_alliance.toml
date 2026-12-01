@@ -1,0 +1,127 @@
+# BB2025 roster from https://bloodbowlbase.ru/bb2025/teams/ (read 27 Nov 2026).
+# ag/pa/av are target numbers as in the book (3+ -> 3; pa 0 = no passing ability).
+name = "Old World Alliance"
+tier = 1
+reroll_cost = 70000
+special_rules = ["Old World Classic"]
+
+[[positions]]
+name = "Human Lineman"
+max = 16
+cost = 50000
+ma = 6
+st = 3
+ag = 3
+pa = 4
+av = 9
+skills = []
+
+[[positions]]
+name = "Halfling Hopeful"
+max = 3
+cost = 30000
+ma = 5
+st = 2
+ag = 3
+pa = 4
+av = 7
+skills = ["Dodge", "Right Stuff", "Stunty"]
+
+[[positions]]
+name = "Human Catcher"
+max = 1
+cost = 75000
+ma = 8
+st = 3
+ag = 3
+pa = 4
+av = 8
+skills = ["Catch", "Dodge"]
+
+[[positions]]
+name = "Dwarf Lineman"
+max = 3
+cost = 70000
+ma = 4
+st = 3
+ag = 4
+pa = 5
+av = 10
+skills = ["Block", "Defensive", "Thick Skull"]
+
+[[positions]]
+name = "Human Thrower"
+max = 1
+cost = 75000
+ma = 6
+st = 3
+ag = 3
+pa = 3
+av = 9
+skills = ["Pass", "Sure Hands"]
+
+[[positions]]
+name = "Dwarf Runner"
+max = 1
+cost = 80000
+ma = 6
+st = 3
+ag = 3
+pa = 4
+av = 9
+skills = ["Sprint", "Sure Hands", "Thick Skull"]
+
+[[positions]]
+name = "Human Blitzer"
+max = 1
+cost = 85000
+ma = 7
+st = 3
+ag = 3
+pa = 4
+av = 9
+skills = ["Block", "Tackle"]
+
+[[positions]]
+name = "Dwarf Blitzer"
+max = 1
+cost = 100000
+ma = 5
+st = 3
+ag = 4
+pa = 4
+av = 10
+skills = ["Block", "Diving Tackle", "Tackle", "Thick Skull"]
+
+[[positions]]
+name = "Troll Slayer"
+max = 1
+cost = 95000
+ma = 5
+st = 3
+ag = 4
+pa = 5
+av = 9
+skills = ["Block", "Dauntless", "Frenzy", "Hatred (Troll)", "Thick Skull"]
+
+[[positions]]
+name = "Ogre"
+max = 1
+cost = 140000
+ma = 5
+st = 5
+ag = 4
+pa = 5
+av = 10
+skills = ["Bone Head", "Loner (3+)", "Mighty Blow", "Thick Skull", "Throw Team-mate"]
+
+[[positions]]
+name = "Altern Forest Treeman"
+max = 1
+cost = 120000
+ma = 2
+st = 6
+ag = 5
+pa = 5
+av = 11
+skills = ["Loner (4+)", "Mighty Blow", "Stand Firm", "Strong Arm", "Take Root", "Thick Skull", "Throw Team-mate", "Timmm-ber!"]

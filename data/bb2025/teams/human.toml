@@ -1,0 +1,22 @@
+# The Human team we play with in BB2025: the botbowl BB2016 shape (2 Blitzers, 1 Thrower,
+# 2 Catchers, 7 Linemen, 3 re-rolls; 895k of 1,000k) with the Thrower as Team Captain (Pro).
+name = "Human Team"
+race = "Human"
+rerolls = 3
+
+[[players]]
+position = "Blitzer"
+count = 2
+
+[[players]]
+position = "Thrower"
+count = 1
+extra_skills = ["Pro"]   # Team Captain
+
+[[players]]
+position = "Catcher"
+count = 2
+
+[[players]]
+position = "Lineman"
+count = 7

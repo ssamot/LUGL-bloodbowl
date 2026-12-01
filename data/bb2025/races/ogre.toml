@@ -1,0 +1,39 @@
+# BB2025 roster from https://bloodbowlbase.ru/bb2025/teams/ (read 27 Nov 2026).
+# ag/pa/av are target numbers as in the book (3+ -> 3; pa 0 = no passing ability).
+name = "Ogre"
+tier = 4
+reroll_cost = 70000
+special_rules = ["Brawlin' Brutes", "Low Cost Linemen"]
+
+[[positions]]
+name = "Gnoblar Lineman"
+max = 16
+cost = 15000
+ma = 5
+st = 1
+ag = 3
+pa = 4
+av = 6
+skills = ["Dodge", "Right Stuff", "Sidestep", "Stunty", "Titchy"]
+
+[[positions]]
+name = "Ogre Blocker"
+max = 5
+cost = 140000
+ma = 5
+st = 5
+ag = 4
+pa = 5
+av = 10
+skills = ["Bone Head", "Mighty Blow", "Thick Skull", "Throw Team-mate"]
+
+[[positions]]
+name = "Ogre Runt Punter"
+max = 1
+cost = 145000
+ma = 5
+st = 5
+ag = 4
+pa = 4
+av = 10
+skills = ["Bone Head", "Kick Team-mate", "Mighty Blow", "Thick Skull"]

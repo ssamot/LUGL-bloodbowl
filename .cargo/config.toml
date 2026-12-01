@@ -1,0 +1,4 @@
+# Build for the CPU of the machine that compiles (AVX2/AVX-512 on x86, NEON on Apple Silicon):
+# self-play is ~10% faster. Remove this if you copy binaries to a different machine.
+[build]
+rustflags = ["-C", "target-cpu=native"]

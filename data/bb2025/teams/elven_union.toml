@@ -1,0 +1,20 @@
+# Typical 1,000k BB2025 starting build (995k; scripts/make_bb2025_teams.py).
+name = "Elven Union"
+race = "Elven Union"
+rerolls = 2
+
+[[players]]
+position = "Elf Blitzer"
+count = 2
+
+[[players]]
+position = "Elf Catcher"
+count = 2
+
+[[players]]
+position = "Elf Thrower"
+count = 1
+
+[[players]]
+position = "Elf Lineman"
+count = 6

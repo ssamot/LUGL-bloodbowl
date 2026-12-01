@@ -1,0 +1,66 @@
+# BB2025 roster from https://bloodbowlbase.ru/bb2025/teams/ (read 27 Nov 2026).
+# ag/pa/av are target numbers as in the book (3+ -> 3; pa 0 = no passing ability).
+name = "Chaos Dwarf"
+tier = 1
+reroll_cost = 70000
+special_rules = ["Favoured of Hashut"]
+[[positions]]
+name = "Hobgoblin Lineman"
+max = 16
+cost = 40000
+ma = 6
+st = 3
+ag = 3
+pa = 4
+av = 8
+skills = []
+[[positions]]
+name = "Sneaky Stabba"
+max = 2
+cost = 60000
+ma = 6
+st = 3
+ag = 3
+pa = 5
+av = 8
+skills = ["Shadowing", "Stab"]
+[[positions]]
+name = "Chaos Dwarf Blocker"
+max = 4
+cost = 70000
+ma = 4
+st = 3
+ag = 4
+pa = 6
+av = 10
+skills = ["Block", "Iron Hard Skin", "Thick Skull"]
+[[positions]]
+name = "Flamesmith"
+max = 2
+cost = 80000
+ma = 5
+st = 3
+ag = 4
+pa = 6
+av = 10
+skills = ["Brawler", "Breathe Fire", "Disturbing Presence", "Thick Skull"]
+[[positions]]
+name = "Bull Centaur"
+max = 2
+cost = 130000
+ma = 6
+st = 4
+ag = 4
+pa = 6
+av = 10
+skills = ["Sprint", "Sure Feet", "Thick Skull", "Unsteady"]
+[[positions]]
+name = "Minotaur"
+max = 1
+cost = 150000
+ma = 5
+st = 5
+ag = 4
+pa = 6
+av = 9
+skills = ["Frenzy", "Horns", "Loner (4+)", "Mighty Blow", "Thick Skull", "Unchannelled Fury"]

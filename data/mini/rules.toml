@@ -1,0 +1,5 @@
+# League rules for mini (exactly solvable) teams.
+starting_budget = 100000000
+min_players     = 1
+max_players     = 4
+max_rerolls     = 8

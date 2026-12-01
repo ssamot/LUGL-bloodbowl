@@ -1,0 +1,61 @@
+# BB2025 roster from https://bloodbowlbase.ru/bb2025/teams/ (read 27 Nov 2026).
+# ag/pa/av are target numbers as in the book (3+ -> 3; pa 0 = no passing ability).
+name = "Skaven"
+tier = 2
+reroll_cost = 50000
+special_rules = ["Underworld Challenge"]
+
+[[positions]]
+name = "Skaven Clanrat"
+max = 16
+cost = 50000
+ma = 7
+st = 3
+ag = 3
+pa = 4
+av = 8
+skills = []
+
+[[positions]]
+name = "Skaven Thrower"
+max = 2
+cost = 80000
+ma = 7
+st = 3
+ag = 3
+pa = 2
+av = 8
+skills = ["Pass", "Sure Hands"]
+
+[[positions]]
+name = "Gutter Runner"
+max = 2
+cost = 85000
+ma = 9
+st = 2
+ag = 2
+pa = 4
+av = 8
+skills = ["Dodge", "Stab"]
+
+[[positions]]
+name = "Skaven Blitzer"
+max = 2
+cost = 90000
+ma = 8
+st = 3
+ag = 3
+pa = 4
+av = 9
+skills = ["Block", "Strip Ball"]
+
+[[positions]]
+name = "Rat Ogre"
+max = 1
+cost = 150000
+ma = 6
+st = 5
+ag = 4
+pa = 6
+av = 9
+skills = ["Animal Savagery", "Frenzy", "Loner (4+)", "Mighty Blow", "Prehensile Tail"]

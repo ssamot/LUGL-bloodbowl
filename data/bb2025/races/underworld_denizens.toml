@@ -1,0 +1,94 @@
+# BB2025 roster from https://bloodbowlbase.ru/bb2025/teams/ (read 27 Nov 2026).
+# ag/pa/av are target numbers as in the book (3+ -> 3; pa 0 = no passing ability).
+name = "Underworld Denizens"
+tier = 1
+reroll_cost = 70000
+special_rules = ["Underworld Challenge", "Bribery and Corruption"]
+
+[[positions]]
+name = "Goblin Lineman"
+max = 16
+cost = 40000
+ma = 6
+st = 2
+ag = 3
+pa = 4
+av = 8
+skills = ["Dodge", "Right Stuff", "Stunty"]
+
+[[positions]]
+name = "Snotling Lineman"
+max = 6
+cost = 15000
+ma = 5
+st = 1
+ag = 3
+pa = 4
+av = 6
+skills = ["Dodge", "Insignificant", "Right Stuff", "Sidestep", "Stunty", "Titchy"]
+
+[[positions]]
+name = "Skaven Clanrat"
+max = 3
+cost = 50000
+ma = 7
+st = 3
+ag = 3
+pa = 4
+av = 8
+skills = ["Animosity (Goblin)"]
+
+[[positions]]
+name = "Skaven Thrower"
+max = 1
+cost = 80000
+ma = 7
+st = 3
+ag = 3
+pa = 2
+av = 8
+skills = ["Animosity (Goblin)", "Pass", "Sure Hands"]
+
+[[positions]]
+name = "Gutter Runner"
+max = 1
+cost = 85000
+ma = 9
+st = 2
+ag = 2
+pa = 4
+av = 8
+skills = ["Animosity (Goblin)", "Dodge", "Stab"]
+
+[[positions]]
+name = "Skaven Blitzer"
+max = 1
+cost = 90000
+ma = 8
+st = 3
+ag = 3
+pa = 4
+av = 9
+skills = ["Animosity (Goblin)", "Block", "Strip Ball"]
+
+[[positions]]
+name = "Troll"
+max = 1
+cost = 115000
+ma = 4
+st = 5
+ag = 5
+pa = 5
+av = 10
+skills = ["Always Hungry", "Loner (4+)", "Mighty Blow", "Projectile Vomit", "Really Stupid", "Regeneration", "Throw Team-mate"]
+
+[[positions]]
+name = "Rat Ogre"
+max = 1
+cost = 150000
+ma = 6
+st = 5
+ag = 4
+pa = 6
+av = 9
+skills = ["Animal Savagery", "Frenzy", "Loner (4+)", "Mighty Blow", "Prehensile Tail"]

@@ -1,0 +1,24 @@
+# Typical 1,000k BB2025 starting build (950k; scripts/make_bb2025_teams.py).
+name = "Imperial Nobility"
+race = "Imperial Nobility"
+rerolls = 2
+
+[[players]]
+position = "Noble Blitzer"
+count = 2
+
+[[players]]
+position = "Imperial Thrower"
+count = 1
+
+[[players]]
+position = "Bodyguard"
+count = 3
+
+[[players]]
+position = "Ogre"
+count = 1
+
+[[players]]
+position = "Imperial Retainer"
+count = 4

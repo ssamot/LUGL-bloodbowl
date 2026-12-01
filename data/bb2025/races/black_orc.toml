@@ -1,0 +1,36 @@
+# BB2025 roster from https://bloodbowlbase.ru/bb2025/teams/ (read 27 Nov 2026).
+# ag/pa/av are target numbers as in the book (3+ -> 3; pa 0 = no passing ability).
+name = "Black Orc"
+tier = 3
+reroll_cost = 60000
+special_rules = ["Bribery and Corruption", "Brawlin' Brutes"]
+[[positions]]
+name = "Goblin Bruiser"
+max = 16
+cost = 45000
+ma = 6
+st = 2
+ag = 3
+pa = 4
+av = 8
+skills = ["Dodge", "Right Stuff", "Stunty", "Thick Skull"]
+[[positions]]
+name = "Black Orc"
+max = 6
+cost = 90000
+ma = 4
+st = 4
+ag = 4
+pa = 5
+av = 10
+skills = ["Brawler", "Grab"]
+[[positions]]
+name = "Trained Troll"
+max = 1
+cost = 115000
+ma = 4
+st = 5
+ag = 5
+pa = 5
+av = 10
+skills = ["Always Hungry", "Mighty Blow", "Projectile Vomit", "Really Stupid", "Regeneration", "Throw Team-mate"]

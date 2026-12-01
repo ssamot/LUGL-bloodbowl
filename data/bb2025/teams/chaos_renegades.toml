@@ -1,0 +1,36 @@
+# Typical 1,000k BB2025 starting build (980k; scripts/make_bb2025_teams.py).
+name = "Chaos Renegades"
+race = "Chaos Renegades"
+rerolls = 3
+
+[[players]]
+position = "Minotaur"
+count = 1
+
+[[players]]
+position = "Ogre"
+count = 1
+
+[[players]]
+position = "Renegade Human Thrower"
+count = 1
+
+[[players]]
+position = "Renegade Dark Elf"
+count = 1
+
+[[players]]
+position = "Renegade Skaven"
+count = 1
+
+[[players]]
+position = "Renegade Orc"
+count = 1
+
+[[players]]
+position = "Renegade Goblin"
+count = 1
+
+[[players]]
+position = "Renegade Human"
+count = 4

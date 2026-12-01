@@ -1,0 +1,24 @@
+# Typical 1,000k BB2025 starting build (970k; scripts/make_bb2025_teams.py).
+name = "Necromantic Horror"
+race = "Necromantic Horror"
+rerolls = 1
+
+[[players]]
+position = "Werewolf"
+count = 2
+
+[[players]]
+position = "Flesh Golem"
+count = 2
+
+[[players]]
+position = "Ghoul Runner"
+count = 2
+
+[[players]]
+position = "Wraith"
+count = 2
+
+[[players]]
+position = "Zombie Lineman"
+count = 3

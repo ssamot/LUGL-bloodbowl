@@ -1,0 +1,50 @@
+# BB2025 roster from https://bloodbowlbase.ru/bb2025/teams/ (read 27 Nov 2026).
+# ag/pa/av are target numbers as in the book (3+ -> 3; pa 0 = no passing ability).
+name = "High Elf"
+tier = 1
+reroll_cost = 50000
+special_rules = []
+
+[[positions]]
+name = "High Elf Lineman"
+max = 16
+cost = 65000
+ma = 6
+st = 3
+ag = 2
+pa = 3
+av = 9
+skills = []
+
+[[positions]]
+name = "Phoenix Warrior"
+max = 2
+cost = 90000
+ma = 6
+st = 3
+ag = 2
+pa = 2
+av = 9
+skills = ["Cloud Burster", "Pass", "Safe Pass"]
+
+[[positions]]
+name = "Dragon Prince"
+max = 2
+cost = 110000
+ma = 8
+st = 3
+ag = 2
+pa = 4
+av = 9
+skills = ["Block", "My Ball", "Steady Footing"]
+
+[[positions]]
+name = "White Lion"
+max = 2
+cost = 110000
+ma = 7
+st = 3
+ag = 2
+pa = 3
+av = 9
+skills = ["Claws", "Wrestle"]

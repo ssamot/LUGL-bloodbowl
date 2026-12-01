@@ -1,0 +1,58 @@
+name = "Human"
+reroll_cost = 50000
+
+# pa = 0 means the player has no passing ability ("-")
+[[positions]]
+name = "Lineman"
+cost = 50000
+max = 16
+ma = 6
+st = 3
+ag = 3
+pa = 4
+av = 9
+skills = []
+
+[[positions]]
+name = "Thrower"
+cost = 80000
+max = 2
+ma = 6
+st = 3
+ag = 3
+pa = 2
+av = 9
+skills = ["Sure Hands", "Pass"]
+
+[[positions]]
+name = "Catcher"
+cost = 65000
+max = 4
+ma = 8
+st = 2
+ag = 3
+pa = 5
+av = 8
+skills = ["Catch", "Dodge"]
+
+[[positions]]
+name = "Blitzer"
+cost = 85000
+max = 4
+ma = 7
+st = 3
+ag = 3
+pa = 4
+av = 9
+skills = ["Block"]
+
+[[positions]]
+name = "Ogre"
+cost = 140000
+max = 1
+ma = 5
+st = 5
+ag = 4
+pa = 5
+av = 10
+skills = ["Mighty Blow", "Thick Skull", "Bone Head", "Loner"]

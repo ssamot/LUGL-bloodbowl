@@ -1,0 +1,56 @@
+# BB2025 roster from https://bloodbowlbase.ru/bb2025/teams/ (read 27 Nov 2026).
+# ag/pa/av are target numbers as in the book (3+ -> 3; pa 0 = no passing ability).
+name = "Chaos Chosen"
+tier = 3
+reroll_cost = 50000
+special_rules = ["Favoured of..."]
+[[positions]]
+name = "Beastman Lineman"
+max = 16
+cost = 55000
+ma = 6
+st = 3
+ag = 3
+pa = 3
+av = 9
+skills = ["Horns", "Thick Skull"]
+[[positions]]
+name = "Chaos Chosen"
+max = 4
+cost = 100000
+ma = 5
+st = 4
+ag = 3
+pa = 5
+av = 10
+skills = ["Arm Bar"]
+[[positions]]
+name = "Troll"
+max = 1
+cost = 115000
+ma = 4
+st = 5
+ag = 5
+pa = 5
+av = 10
+skills = ["Always Hungry", "Loner (4+)", "Mighty Blow", "Projectile Vomit", "Really Stupid", "Regeneration", "Throw Team-mate"]
+[[positions]]
+name = "Ogre"
+max = 1
+cost = 140000
+ma = 5
+st = 5
+ag = 4
+pa = 5
+av = 10
+skills = ["Bone Head", "Loner (4+)", "Mighty Blow", "Thick Skull", "Throw Team-mate"]
+[[positions]]
+name = "Minotaur"
+max = 1
+cost = 150000
+ma = 5
+st = 5
+ag = 4
+pa = 6
+av = 9
+skills = ["Frenzy", "Horns", "Loner (4+)", "Mighty Blow", "Thick Skull", "Unchannelled Fury"]

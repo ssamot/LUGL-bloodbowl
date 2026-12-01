@@ -1,0 +1,36 @@
+# Typical 1,000k BB2025 starting build (990k; scripts/make_bb2025_teams.py).
+name = "Old World Alliance"
+race = "Old World Alliance"
+rerolls = 2
+
+[[players]]
+position = "Ogre"
+count = 1
+
+[[players]]
+position = "Human Blitzer"
+count = 1
+
+[[players]]
+position = "Dwarf Blitzer"
+count = 1
+
+[[players]]
+position = "Troll Slayer"
+count = 1
+
+[[players]]
+position = "Human Thrower"
+count = 1
+
+[[players]]
+position = "Human Catcher"
+count = 1
+
+[[players]]
+position = "Dwarf Runner"
+count = 1
+
+[[players]]
+position = "Human Lineman"
+count = 4

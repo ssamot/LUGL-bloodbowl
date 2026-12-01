@@ -1,0 +1,12 @@
+# Mini game, 2v2 (larger; exact solving takes much longer).
+name = "Mini Ravens 2"
+race = "Human"
+rerolls = 0
+
+[[players]]
+position = "Blitzer"
+count = 1
+
+[[players]]
+position = "Catcher"
+count = 1

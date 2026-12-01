@@ -1,0 +1,72 @@
+# BB2025 roster from https://bloodbowlbase.ru/bb2025/teams/ (read 27 Nov 2026).
+# ag/pa/av are target numbers as in the book (3+ -> 3; pa 0 = no passing ability).
+name = "Orc"
+tier = 2
+reroll_cost = 60000
+special_rules = ["Brawlin' Brutes", "Team Captain", "Badlands Brawl"]
+
+[[positions]]
+name = "Orc Lineman"
+max = 16
+cost = 50000
+ma = 5
+st = 3
+ag = 3
+pa = 4
+av = 10
+skills = []
+
+[[positions]]
+name = "Goblin Lineman"
+max = 4
+cost = 40000
+ma = 6
+st = 2
+ag = 3
+pa = 4
+av = 8
+skills = ["Dodge", "Right Stuff", "Stunty"]
+
+[[positions]]
+name = "Orc Thrower"
+max = 2
+cost = 75000
+ma = 6
+st = 3
+ag = 3
+pa = 3
+av = 9
+skills = ["Pass", "Sure Hands"]
+
+[[positions]]
+name = "Orc Blitzer"
+max = 2
+cost = 85000
+ma = 6
+st = 3
+ag = 3
+pa = 4
+av = 10
+skills = ["Block", "Break Tackle"]
+
+[[positions]]
+name = "Big Un Blocker"
+max = 2
+cost = 95000
+ma = 5
+st = 4
+ag = 4
+pa = 6
+av = 10
+skills = ["Mighty Blow", "Taunt", "Thick Skull", "Unsteady"]
+
+[[positions]]
+name = "Troll"
+max = 1
+cost = 115000
+ma = 4
+st = 5
+ag = 5
+pa = 5
+av = 10
+skills = ["Always Hungry", "Loner (4+)", "Mighty Blow", "Projectile Vomit", "Really Stupid", "Regeneration", "Throw Team-mate"]

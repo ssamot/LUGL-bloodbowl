@@ -1,0 +1,46 @@
+# BB2025 roster from https://bloodbowlbase.ru/bb2025/teams/ (read 27 Nov 2026).
+# ag/pa/av are target numbers as in the book (3+ -> 3; pa 0 = no passing ability).
+name = "Bretonnian"
+tier = 2
+reroll_cost = 60000
+special_rules = []
+[[positions]]
+name = "Bretonnian Squire"
+max = 16
+cost = 50000
+ma = 6
+st = 3
+ag = 3
+pa = 4
+av = 8
+skills = ["Wrestle"]
+[[positions]]
+name = "Bretonnian Knight Catcher"
+max = 2
+cost = 85000
+ma = 7
+st = 3
+ag = 3
+pa = 4
+av = 9
+skills = ["Catch", "Dauntless", "Nerves of Steel"]
+[[positions]]
+name = "Bretonnian Knight Thrower"
+max = 2
+cost = 80000
+ma = 6
+st = 3
+ag = 3
+pa = 3
+av = 9
+skills = ["Dauntless", "Nerves of Steel", "Pass"]
+[[positions]]
+name = "Grail Knight"
+max = 2
+cost = 95000
+ma = 7
+st = 3
+ag = 3
+pa = 4
+av = 10
+skills = ["Block", "Dauntless", "Steady Footing"]

@@ -1,0 +1,61 @@
+# BB2025 roster from https://bloodbowlbase.ru/bb2025/teams/ (read 27 Nov 2026).
+# ag/pa/av are target numbers as in the book (3+ -> 3; pa 0 = no passing ability).
+name = "Gnome"
+tier = 4
+reroll_cost = 50000
+special_rules = []
+
+[[positions]]
+name = "Gnome Lineman"
+max = 16
+cost = 40000
+ma = 5
+st = 2
+ag = 3
+pa = 4
+av = 7
+skills = ["Jump Up", "Right Stuff", "Stunty", "Wrestle"]
+
+[[positions]]
+name = "Woodland Fox"
+max = 2
+cost = 50000
+ma = 7
+st = 2
+ag = 2
+pa = 0
+av = 6
+skills = ["Dodge", "My Ball", "Sidestep", "Stunty"]
+
+[[positions]]
+name = "Gnome Illusionist"
+max = 2
+cost = 50000
+ma = 5
+st = 2
+ag = 3
+pa = 3
+av = 7
+skills = ["Jump Up", "Stunty", "Trickster", "Wrestle"]
+
+[[positions]]
+name = "Gnome Beastmaster"
+max = 2
+cost = 55000
+ma = 5
+st = 2
+ag = 3
+pa = 4
+av = 8
+skills = ["Guard", "Jump Up", "Stunty", "Wrestle"]
+
+[[positions]]
+name = "Altern Forest Treeman"
+max = 2
+cost = 120000
+ma = 2
+st = 6
+ag = 5
+pa = 5
+av = 11
+skills = ["Mighty Blow", "Stand Firm", "Strong Arm", "Take Root", "Thick Skull", "Throw Team-mate", "Timmm-ber!"]

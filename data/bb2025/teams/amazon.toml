@@ -1,0 +1,20 @@
+# Typical 1,000k BB2025 starting build (960k; scripts/make_bb2025_teams.py).
+name = "Amazon"
+race = "Amazon"
+rerolls = 3
+
+[[players]]
+position = "Jaguar Warrior"
+count = 2
+
+[[players]]
+position = "Piranha Warrior"
+count = 2
+
+[[players]]
+position = "Python Warrior"
+count = 1
+
+[[players]]
+position = "Eagle Warrior"
+count = 6

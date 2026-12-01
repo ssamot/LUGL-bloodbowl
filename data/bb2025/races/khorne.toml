@@ -1,0 +1,50 @@
+# BB2025 roster from https://bloodbowlbase.ru/bb2025/teams/ (read 27 Nov 2026).
+# ag/pa/av are target numbers as in the book (3+ -> 3; pa 0 = no passing ability).
+name = "Khorne"
+tier = 3
+reroll_cost = 60000
+special_rules = ["Favoured of Khorne", "Brawlin' Brutes"]
+
+[[positions]]
+name = "Bloodborn Marauder"
+max = 16
+cost = 50000
+ma = 6
+st = 3
+ag = 3
+pa = 4
+av = 8
+skills = ["Frenzy"]
+
+[[positions]]
+name = "Khorngor"
+max = 2
+cost = 70000
+ma = 6
+st = 3
+ag = 3
+pa = 4
+av = 9
+skills = ["Horns", "Juggernaut", "Jump Up", "Thick Skull"]
+
+[[positions]]
+name = "Bloodseeker"
+max = 4
+cost = 105000
+ma = 5
+st = 4
+ag = 4
+pa = 6
+av = 10
+skills = ["Frenzy"]
+
+[[positions]]
+name = "Bloodspawn"
+max = 1
+cost = 160000
+ma = 5
+st = 5
+ag = 4
+pa = 6
+av = 9
+skills = ["Claws", "Frenzy", "Loner (4+)", "Mighty Blow", "Unchannelled Fury"]

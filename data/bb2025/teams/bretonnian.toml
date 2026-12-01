@@ -1,0 +1,20 @@
+# Typical 1,000k BB2025 starting build (935k; scripts/make_bb2025_teams.py).
+name = "Bretonnian"
+race = "Bretonnian"
+rerolls = 3
+
+[[players]]
+position = "Grail Knight"
+count = 2
+
+[[players]]
+position = "Bretonnian Knight Catcher"
+count = 1
+
+[[players]]
+position = "Bretonnian Knight Thrower"
+count = 1
+
+[[players]]
+position = "Bretonnian Squire"
+count = 8

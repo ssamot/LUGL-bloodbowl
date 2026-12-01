@@ -1,0 +1,56 @@
+# BB2025 roster from https://bloodbowlbase.ru/bb2025/teams/ (read 27 Nov 2026).
+# ag/pa/av are target numbers as in the book (3+ -> 3; pa 0 = no passing ability).
+name = "Dwarf"
+tier = 2
+reroll_cost = 60000
+special_rules = ["Brawlin' Brutes", "Bribery and Corruption"]
+[[positions]]
+name = "Dwarf Lineman"
+max = 16
+cost = 70000
+ma = 4
+st = 3
+ag = 4
+pa = 5
+av = 10
+skills = ["Block", "Defensive", "Thick Skull"]
+[[positions]]
+name = "Dwarf Runner"
+max = 2
+cost = 80000
+ma = 6
+st = 3
+ag = 3
+pa = 4
+av = 9
+skills = ["Sprint", "Sure Hands", "Thick Skull"]
+[[positions]]
+name = "Dwarf Blitzer"
+max = 2
+cost = 100000
+ma = 5
+st = 3
+ag = 4
+pa = 4
+av = 10
+skills = ["Block", "Diving Tackle", "Tackle", "Thick Skull"]
+[[positions]]
+name = "Troll Slayer"
+max = 2
+cost = 95000
+ma = 5
+st = 3
+ag = 4
+pa = 5
+av = 9
+skills = ["Block", "Dauntless", "Frenzy", "Hatred (Troll)", "Thick Skull"]
+[[positions]]
+name = "Deathroller"
+max = 1
+cost = 170000
+ma = 5
+st = 7
+ag = 5
+pa = 0
+av = 11
+skills = ["Break Tackle", "Dirty Player", "Juggernaut", "Loner (4+)", "Mighty Blow", "No Ball", "Secret Weapon", "Stand Firm"]

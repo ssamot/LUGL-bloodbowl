@@ -1,0 +1,49 @@
+# Human roster as in botbowl's BB2016 rules (Bot Bowl). Stats use this engine's encoding:
+#   ag = BB2016 roll target for dodge / pick-up / accurate catch (6 - AG): AG 3 -> 3
+#   pa = same as ag (BB2016 passes use AG); av = 2d6 needed to break armour (AV + 1): AV 8 -> 9
+name = "Human BB2016"
+reroll_cost = 50000
+
+[[positions]]
+name = "Lineman"
+cost = 50000
+max = 16
+ma = 6
+st = 3
+ag = 3
+pa = 3
+av = 9
+skills = []
+
+[[positions]]
+name = "Catcher"
+cost = 70000
+max = 4
+ma = 8
+st = 2
+ag = 3
+pa = 3
+av = 8
+skills = ["Catch", "Dodge"]
+
+[[positions]]
+name = "Thrower"
+cost = 70000
+max = 2
+ma = 6
+st = 3
+ag = 3
+pa = 3
+av = 9
+skills = ["Sure Hands", "Pass"]
+
+[[positions]]
+name = "Blitzer"
+cost = 90000
+max = 4
+ma = 7
+st = 3
+ag = 3
+pa = 3
+av = 9
+skills = ["Block"]

@@ -1,0 +1,16 @@
+# Typical 1,000k BB2025 starting build (990k; scripts/make_bb2025_teams.py).
+name = "Lizardmen"
+race = "Lizardmen"
+rerolls = 1
+
+[[players]]
+position = "Kroxigor"
+count = 1
+
+[[players]]
+position = "Saurus Blocker"
+count = 6
+
+[[players]]
+position = "Skink Lineman"
+count = 4

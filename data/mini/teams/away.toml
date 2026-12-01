@@ -1,0 +1,8 @@
+name = "Mini Gitz"
+race = "Orc"
+rerolls = 1
+
+[[players]]
+position = "Blitzer"
+count = 1
+names = ["Ugroth"]

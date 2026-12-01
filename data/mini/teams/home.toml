@@ -1,0 +1,9 @@
+# Mini game, 1v1. Edit and re-run `make solve-mini` to get exact values.
+name = "Mini Ravens"
+race = "Human"
+rerolls = 1
+
+[[players]]
+position = "Blitzer"
+count = 1
+names = ["Griff"]

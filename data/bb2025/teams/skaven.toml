@@ -1,0 +1,24 @@
+# Typical 1,000k BB2025 starting build (980k; scripts/make_bb2025_teams.py).
+name = "Skaven"
+race = "Skaven"
+rerolls = 2
+
+[[players]]
+position = "Rat Ogre"
+count = 1
+
+[[players]]
+position = "Skaven Blitzer"
+count = 2
+
+[[players]]
+position = "Gutter Runner"
+count = 2
+
+[[players]]
+position = "Skaven Thrower"
+count = 1
+
+[[players]]
+position = "Skaven Clanrat"
+count = 6

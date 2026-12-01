@@ -1,0 +1,28 @@
+# Typical 1,000k BB2025 starting build (960k; scripts/make_bb2025_teams.py).
+name = "Night Goblin"
+race = "Night Goblin"
+rerolls = 3
+
+[[players]]
+position = "Trained Troll"
+count = 1
+
+[[players]]
+position = "Squig Hopper"
+count = 2
+
+[[players]]
+position = "Cave Squig"
+count = 2
+
+[[players]]
+position = "Squig Wrangler"
+count = 1
+
+[[players]]
+position = "Squig Herder"
+count = 1
+
+[[players]]
+position = "Night Goblin Lineman"
+count = 4

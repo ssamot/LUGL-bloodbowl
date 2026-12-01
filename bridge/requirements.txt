@@ -1,0 +1,12 @@
+# botbowl itself is installed from its repository (make botbowl); these are its runtime needs,
+# unpinned so they install on current Python versions (botbowl pins numpy 1.24, which no longer builds).
+numpy
+untangle
+python-interface
+stopit
+cloudpickle
+tabulate
+gym
+Flask
+pillow  # bridge/gif.py
+matplotlib  # scripts/plot.py (all charts, PDF)

@@ -1,0 +1,50 @@
+# BB2025 roster from https://bloodbowlbase.ru/bb2025/teams/ (read 27 Nov 2026).
+# ag/pa/av are target numbers as in the book (3+ -> 3; pa 0 = no passing ability).
+name = "Lizardmen"
+tier = 1
+reroll_cost = 70000
+special_rules = []
+
+[[positions]]
+name = "Skink Lineman"
+max = 16
+cost = 60000
+ma = 8
+st = 2
+ag = 3
+pa = 4
+av = 8
+skills = ["Dodge", "Stunty"]
+
+[[positions]]
+name = "Chameleon Skink"
+max = 2
+cost = 70000
+ma = 7
+st = 2
+ag = 3
+pa = 3
+av = 8
+skills = ["Dodge", "On the Ball", "Shadowing", "Stunty"]
+
+[[positions]]
+name = "Saurus Blocker"
+max = 6
+cost = 90000
+ma = 6
+st = 4
+ag = 5
+pa = 6
+av = 10
+skills = ["Juggernaut", "Unsteady"]
+
+[[positions]]
+name = "Kroxigor"
+max = 1
+cost = 140000
+ma = 6
+st = 5
+ag = 5
+pa = 6
+av = 10
+skills = ["Bone Head", "Loner (4+)", "Mighty Blow", "Prehensile Tail", "Thick Skull"]

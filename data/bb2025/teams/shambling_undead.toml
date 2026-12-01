@@ -1,0 +1,24 @@
+# Typical 1,000k BB2025 starting build (970k; scripts/make_bb2025_teams.py).
+name = "Shambling Undead"
+race = "Shambling Undead"
+rerolls = 2
+
+[[players]]
+position = "Mummy"
+count = 2
+
+[[players]]
+position = "Wight Blitzer"
+count = 2
+
+[[players]]
+position = "Ghoul Runner"
+count = 2
+
+[[players]]
+position = "Skeleton Lineman"
+count = 4
+
+[[players]]
+position = "Zombie Lineman"
+count = 2

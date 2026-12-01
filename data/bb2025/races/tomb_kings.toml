@@ -1,0 +1,50 @@
+# BB2025 roster from https://bloodbowlbase.ru/bb2025/teams/ (read 27 Nov 2026).
+# ag/pa/av are target numbers as in the book (3+ -> 3; pa 0 = no passing ability).
+name = "Tomb Kings"
+tier = 2
+reroll_cost = 60000
+special_rules = ["Sylvanian Spotlight", "Masters of Undeath"]
+
+[[positions]]
+name = "Skeleton Lineman"
+max = 16
+cost = 40000
+ma = 5
+st = 3
+ag = 4
+pa = 6
+av = 8
+skills = ["Regeneration", "Thick Skull"]
+
+[[positions]]
+name = "Tomb Kings Thrower"
+max = 2
+cost = 65000
+ma = 6
+st = 3
+ag = 4
+pa = 3
+av = 9
+skills = ["Pass", "Regeneration", "Sure Hands", "Thick Skull"]
+
+[[positions]]
+name = "Tomb Kings Blitzer"
+max = 2
+cost = 85000
+ma = 6
+st = 3
+ag = 4
+pa = 5
+av = 9
+skills = ["Block", "Regeneration", "Thick Skull"]
+
+[[positions]]
+name = "Tomb Guardian"
+max = 4
+cost = 115000
+ma = 4
+st = 5
+ag = 5
+pa = 6
+av = 10
+skills = ["Brawler", "Decay", "Regeneration"]

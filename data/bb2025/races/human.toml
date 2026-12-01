@@ -1,0 +1,72 @@
+# Human roster, Blood Bowl 2025 (https://bloodbowlbase.ru/bb2025/teams/Human/). Tier 2.
+# Stats as in the book: ag and pa are target numbers (AG 3+ -> 3), av is the armour target
+# (AV 9+ -> 9: broken on 2D6 >= 9). Special rule: Team Captain (one player has Pro, free).
+name = "Human"
+reroll_cost = 50000
+
+[[positions]]
+name = "Lineman"
+cost = 50000
+max = 16
+ma = 6
+st = 3
+ag = 3
+pa = 4
+av = 9
+skills = []
+
+[[positions]]
+name = "Catcher"
+cost = 75000
+max = 2
+ma = 8
+st = 3
+ag = 3
+pa = 4
+av = 8
+skills = ["Catch", "Dodge"]
+
+[[positions]]
+name = "Thrower"
+cost = 75000
+max = 2
+ma = 6
+st = 3
+ag = 3
+pa = 3
+av = 9
+skills = ["Pass", "Sure Hands"]
+
+[[positions]]
+name = "Blitzer"
+cost = 85000
+max = 2
+ma = 7
+st = 3
+ag = 3
+pa = 4
+av = 9
+skills = ["Block", "Tackle"]
+
+# Not used by our team yet (their traits are not simulated): Halfling Hopeful, Ogre.
+[[positions]]
+name = "Halfling Hopeful"
+cost = 30000
+max = 3
+ma = 5
+st = 2
+ag = 3
+pa = 4
+av = 7
+skills = ["Dodge", "Right Stuff", "Stunty"]
+
+[[positions]]
+name = "Ogre"
+cost = 140000
+max = 1
+ma = 5
+st = 5
+ag = 4
+pa = 5
+av = 10
+skills = ["Bone Head", "Loner (3+)", "Mighty Blow", "Thick Skull", "Throw Team-mate"]
