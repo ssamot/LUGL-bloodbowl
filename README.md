@@ -1,6 +1,6 @@
 # LUGL blood bowl
 
-This is Blood Bowl engine in Rust and a bot that teaches itself to play by self-play, mostly developed using Anthropic's Claude. In a sense, this is classic game AI/RL project, aimed at creating a bot that can play bloodbowl. We have two setups, one for BB2016, which is what the botbowl competition was held on, and one with BB2025, which is the newer version of Blood Bowl. 
+This is a Blood Bowl engine in Rust and a bot that teaches itself to play by self-play, mostly developed using Anthropic's Claude. In a sense, this is a classic game AI/RL project, aimed at creating a bot that can play a popular boardgame. We have two setups, one for BB2016, which is what the botbowl competition was held on, and one for BB2025, which is the newer version of Blood Bowl. 
 
 **Headline (BB2016, inside botbowl, 200 games per point):** after 17 hours of self-play on one
 machine, the network beats botbowl's scripted bot 0.84, and with one extra decision of search at
